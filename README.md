@@ -9,12 +9,12 @@ Practice for lecture 8: build and edit a table with **pandas**, then clean, filt
 
 ## Order in class
 
-1. `pandas_basic.ipynb` — Series and DataFrame, adding a column and a row, `dtypes`, `.at`, saving to CSV/Excel and loading back.
+1. `pandas_basic.ipynb` — Series and DataFrame, adding a column and a row, `dtypes`, `.loc`, saving to CSV/Excel and loading back.
 2. `data_processing.ipynb` — Palmer Penguins: `read_csv` from a URL, filtering, `dropna`, `drop_duplicates`, z-score outliers, `describe`, `groupby`, histograms and `seaborn` plots.
 
 ## New ideas to introduce briefly
 
-`pd.Series` · `pd.DataFrame` · `df["col"] = ...` · `df.loc` / `df.at` · `df.dtypes` · `to_csv` / `read_csv` · `dropna` · `drop_duplicates` · z-score · `groupby` · `sns.relplot`
+`pd.Series` · `pd.DataFrame` · `df["col"] = ...` · `df.loc` · `df.dtypes` · `to_csv` / `read_csv` · `dropna` · `drop_duplicates` · z-score · `groupby` · `sns.relplot`
 
 ## Colab tips
 
